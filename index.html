@@ -118,6 +118,108 @@
   <section id="projects" class="container mt-4">
     <h2 class="section-title">Projects</h2>
     <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card project-card">
+          <img src="Stitchanda.png" alt="StitchAnda">
+          <div class="card-body">
+            <h5 class="card-title text-primary">StitchAnda</h5>
+
+            <p class="card-text">
+              Stitchanda is an AI-powered tailoring platform that connects customers,
+              tailors, and delivery partners in a single ecosystem. The application
+              streamlines custom clothing orders through AI-assisted body measurements,
+              order tracking, and real-time communication, making the tailoring process
+              more efficient and accessible.
+            </p>
+
+            <p><strong>Tech Stack:</strong> Flutter, Firebase, AI, REST API</p>
+
+            <a href="https://github.com/ToobaFayyaz55/stitchanda_tailor"
+              target="_blank"
+              class="btn btn-primary btn-sm">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card project-card">
+          <img src="CheckInMate.png" alt="CheckInMate">
+          <div class="card-body">
+            <h5 class="card-title text-info">CheckInMate</h5>
+
+            <p class="card-text">
+              CheckInMate is a web-based room booking and food ordering system
+              developed for the NED University Registrar's Office to streamline
+              accommodation and meal management for international faculty. The
+              application provides an efficient platform for managing room
+              reservations, food orders, and administrative operations through a
+              user-friendly interface.
+            </p>
+
+            <p><strong>Tech Stack:</strong> Spring Boot, Java, Oracle Database, HTML, CSS, Bootstrap</p>
+
+            <a href="https://github.com/ToobaFayyaz55/CheckInMate"
+              target="_blank"
+              class="btn btn-info btn-sm text-white">
+              GitHub
+            </a>
+
+            <button
+              class="btn btn-outline-info btn-sm"
+              data-bs-toggle="modal"
+              data-bs-target="#checkinmateVideo">
+
+              ▶ Watch Demo
+
+            </button>
+          </div>
+        </div>
+      </div>  
+
+      <div class="col-md-4">
+        <div class="card project-card">
+          <img src="SabzUmeed.png" alt="SabzUmeed">
+          <div class="card-body">
+
+            <h5 class="card-title text-success">SabzUmeed</h5>
+
+            <p class="card-text">
+              SabzUmeed is a smart agriculture platform that helps farmers manage crop
+              inventory, discover nearby markets, and share farming equipment. Designed
+              for low-connectivity rural areas, it promotes sustainable farming through
+              intelligent resource management and community collaboration. it helps 
+              reduce post-harvest losses, improve resource utilization, and connect 
+              farming communities through an easy-to-use digital ecosystem.
+            </p>
+
+            <p>
+              <strong>Tech Stack:</strong>
+              React Native, Supabase, GPS, Local Storage
+            </p>
+
+            <a href="https://github.com/ToobaFayyaz55/Build4Better-Hackathon"
+              target="_blank"
+              class="btn btn-success btn-sm">
+              GitHub
+            </a>
+
+            <button
+              class="btn btn-outline-success btn-sm"
+              data-bs-toggle="modal"
+              data-bs-target="#sabzumeedVideo">
+
+              ▶ Watch Demo
+
+            </button>
+
+          </div>
+        </div>
+      </div>
+
+
       <div class="col-md-4">
         <div class="card project-card">
           <img src="MediCare_Diary.png" alt="Medical Reminder App">
@@ -152,15 +254,16 @@
           <div class="card-body">
             <h5 class="card-title text-danger">Smart Expense Tracker</h5>
             <p class="card-text">The Smart Expense Tracker is a mobile application developed with Flutter and Dart that helps users efficiently manage their personal finances. This project demonstrates a strong understanding of state management, user interface (UI) design principles, and mobile application development practices. It is a straightforward yet practical tool that allows users to log their expenses and get a clear overview of their spending habits.
-Key Features:
+              Key Features:
 
-Add expenses with categories,
+              Add expenses with categories,
 
-View monthly/weekly summaries,
+              View monthly/weekly summaries,
 
-Simple charts for visualization,
+              Simple charts for visualization,
 
-Clean and responsive UI.</p>
+              Clean and responsive UI.
+            </p>
             <p><strong>Tech Stack:</strong> Flutter, SQLite</p>
             <a href="https://github.com/ToobaFayyaz55/Expense-Tracker" class="btn btn-danger btn-sm">GitHub</a>
           </div>
@@ -262,6 +365,63 @@ Clean and responsive UI.</p>
   <footer>
     <p>© 2025 Tooba Fayyaz. All Rights Reserved.</p>
   </footer>
+
+  <!-- CheckInMate Demo Modal -->
+    <div class="modal fade" id="checkinmateVideo" tabindex="-1" aria-labelledby="checkinmateVideoLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <h5 class="modal-title" id="checkinmateVideoLabel">
+              CheckInMate Demo
+            </h5>
+
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close">
+            </button>
+          </div>
+
+          <div class="modal-body">
+            <video controls class="w-100">
+              <source src="videos/CheckINMate.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- SabzUmeed Demo Modal -->
+    <div class="modal fade" id="sabzumeedVideo" tabindex="-1" aria-labelledby="sabzumeedVideoLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <h5 class="modal-title" id="sabzumeedVideoLabel">
+              SabzUmeed Demo
+            </h5>
+
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal">
+            </button>
+          </div>
+
+          <div class="modal-body">
+
+            <video controls class="w-100">
+              <source src="videos/SabzUmeed.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
