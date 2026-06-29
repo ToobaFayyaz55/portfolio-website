@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # portfolio-website
 A personal portfolio website built with HTML, CSS, and Bootstrap to showcase my skills, projects, and education as a Software Engineer. The site includes dedicated sections for About Me, Projects, Skills, Education, and Contact, with a modern responsive design.
 =======
@@ -28,11 +27,3 @@ This portfolio is created to highlight my software engineering journey,
 showcase projects, and serve as an online resume for internships, jobs,
 and collaborations.
 
-## 📸 Preview
-
-(Add a screenshot of your portfolio here once deployed)
-
-## 🔗 Live Demo
-
-(Link to your GitHub Pages / Netlify / Vercel site after deployment)
->>>>>>> 4164b47 (Initial commit - Flutter project)
