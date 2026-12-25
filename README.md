@@ -1,29 +1,46 @@
-# portfolio-website
-A personal portfolio website built with HTML, CSS, and Bootstrap to showcase my skills, projects, and education as a Software Engineer. The site includes dedicated sections for About Me, Projects, Skills, Education, and Contact, with a modern responsive design.
-=======
-# 🌐 Portfolio Website
+# Portfolio website
 
-A personal portfolio website built with **HTML, CSS, and Bootstrap** to
-showcase my skills, projects, and education as a Software Engineer.
+Personal portfolio of Tooba Fayyaz, Software Developer. Live at <https://toobafayyaz55.github.io/portfolio-website/>.
 
-## 🚀 Features
+It covers software development first, then QA and blockchain. Every project is labelled as solo, team or contribution.
 
--   Responsive design for desktop and mobile\
--   Hero section with call-to-action\
--   Project cards with image placeholders, tech stack, and links\
--   Skills grid with icons and hover effects\
--   Clean and professional layout using Bootstrap
+## Add or change content
 
-## 🛠 Tech Stack
+Everything that changes often is in **`content.js`**: projects, experience and skills.
 
--   HTML5\
--   CSS3\
--   Bootstrap 5\
--   Bootstrap Icons
+1. Put any screenshot in `assets/img` and any demo video in `assets/video`.
+2. Open `content.js`, copy a template from the top, paste it into the list and fill it in.
+3. Open `index.html` to check it. If something is mistyped, the page says so.
+4. Run `publish.bat`.
 
-## 🎯 Purpose
+To remove something, delete its block. To reorder, move its block. The introduction, about text and contact links are in `index.html`.
 
-This portfolio is created to highlight my software engineering journey,
-showcase projects, and serve as an online resume for internships, jobs,
-and collaborations.
+## Built with
 
+Plain HTML, CSS and JavaScript. There is no build step and no external dependency. Fonts (Gabarito and Figtree, SIL Open Font License) are stored in `assets/fonts`.
+
+## Run locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```
+python -m http.server 8000
+```
+
+Then visit <http://localhost:8000>.
+
+## Structure
+
+```
+content.js          Projects, experience and skills (edit this)
+index.html          Page structure, introduction, about and contact
+assets/css          Styles
+assets/js           Page builder, menu and demo player
+assets/img          Screenshots and icons
+assets/video        Short, silent project demos
+publish.bat         Commit and push helper for Windows
+```
+
+## Publish
+
+Run `publish.bat`. It shows the changes, asks for a commit message (leave it blank to cancel) and never force-pushes. GitHub Pages updates after the push.

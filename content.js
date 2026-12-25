@@ -1,0 +1,157 @@
+/*
+  EDIT THIS FILE TO UPDATE THE PORTFOLIO
+  ======================================
+  To add something: copy a whole block from { to }, paste it below another
+  block, and change the text between the quotes. The page does the layout.
+
+  Remember
+  - Every block ends with a comma:  },
+  - Text goes inside "double quotes". Do not use a double quote inside the text.
+  - Delete any line you do not need. Only name, area, type and about are required.
+  - Put pictures in assets/img and videos in assets/video.
+  - Open index.html to check the result, then run publish.bat.
+
+  PROJECT TEMPLATE (copy from here)
+
+    {
+      name: "Project name",
+      area: "development",            // development, qa or blockchain
+      type: "solo",                   // solo, team or contribution
+      featured: true,                 // true = large, delete the line = small card
+      about: "What it does and who it is for.",
+      myPart: "What you did yourself. Use this for team projects.",
+      tech: "Flutter, Firebase",
+      image: "my-screenshot.png",     // one wide screenshot
+      phones: ["one.png", "two.png"], // or up to three phone screenshots
+      color: "#d9c9fb",               // background behind the picture
+      demo: "my-demo.mp4",
+      github: "https://github.com/ToobaFayyaz55/...",
+      live: "https://...",
+    },
+
+  EXPERIENCE TEMPLATE (copy from here)
+
+    {
+      role: "Job title",
+      company: "Company",
+      dates: "January to March 2027",
+      tasks: ["First task", "Second task"],
+    },
+*/
+
+const CONTENT = {
+
+  // ---------------------------------------------------------------- PROJECTS
+  // The page shows them in this order.
+  projects: [
+    {
+      name: "StitchAnda",
+      area: "development",
+      type: "team",
+      featured: true,
+      about: "A tailoring marketplace that connects customers, local tailors and delivery riders through three Flutter apps and a React admin panel.",
+      myPart: "in the tailor app I built the delivery request and ride status flow, the approval screens for new tailors, password reset, tailor portfolios, and English and Urdu language support.",
+      tech: "Flutter, Bloc, Firebase, Supabase, React, Tailwind CSS",
+      image: "stitchanda-mascot.webp",
+      imageText: "StitchAnda mascot sewing a piece of fabric",
+      color: "#f5dfc8",
+      parts: [
+        ["Customer app", "Order custom clothing"],
+        ["Tailor app", "Manage orders and profile"],
+        ["Driver app", "Handle deliveries"],
+        ["Admin panel", "Oversee the marketplace"],
+      ],
+      github: "https://github.com/ToobaFayyaz55/StitchAnda-Digital-Tailoring-Marketplace",
+    },
+    {
+      name: "CheckInMate",
+      area: "development",
+      type: "solo",
+      featured: true,
+      about: "A room booking and food ordering system for the NED University Registrar's Office, made for hosting international faculty. Guests filter rooms by date and manage bookings, and staff work from an admin dashboard.",
+      tech: "Java, Spring Boot, Oracle Database, HTML, CSS, Bootstrap",
+      image: "checkinmate-admin.webp",
+      imageText: "CheckInMate admin dashboard with booking and revenue figures",
+      color: "#d9c9fb",
+      demo: "checkinmate-demo.mp4",
+    },
+    {
+      name: "SabzUmeed",
+      area: "development",
+      type: "team",
+      label: "Hackathon team project",
+      featured: true,
+      about: "A farming app for tracking crop stock, finding nearby markets, sharing equipment and posting to a community board. Built for the Build4Better hackathon.",
+      myPart: "the equipment sharing screens, including equipment cards, add and edit forms, and calling an owner from a listing.",
+      tech: "React Native, Expo, Supabase, NativeWind",
+      phones: ["sabzumeed-inventory.webp", "sabzumeed-equipment.webp", "sabzumeed-dashboard.webp"],
+      color: "#e2c763",
+      demo: "sabzumeed-demo.mp4",
+      github: "https://github.com/ToobaFayyaz55/Build4Better-Hackathon",
+    },
+    {
+      name: "MediCare Diary",
+      area: "development",
+      type: "solo",
+      label: "Solo project, in progress",
+      about: "A Flutter app that stores medicine schedules on the phone with SQLite. Reminder notifications are the next step.",
+      tech: "Flutter, SQLite",
+      github: "https://github.com/ToobaFayyaz55/MediCare_Diary",
+    },
+    {
+      name: "Fashion store deployment",
+      area: "development",
+      type: "contribution",
+      about: "For a containerised online store in a cloud computing course, I changed the GitHub Actions workflow to deploy to two AWS EC2 instances through Systems Manager.",
+      tech: "GitHub Actions, Docker, AWS EC2",
+      github: "https://github.com/ToobaFayyaz55/E-Commerce-Website",
+    },
+    {
+      name: "Hotingo guest management tests",
+      area: "qa",
+      type: "team",
+      about: "Our group of three tested a hotel management system. I wrote and ran the ten guest management cases, which exposed three defects.",
+      passed: 7,
+      failed: 3,
+      tableTitle: "The three failed cases, run on 7 May 2025",
+      // Each row: what was tested, what should happen, what happened
+      table: [
+        ["Register a guest with an existing CNIC", "Duplicate guest error", "No error shown"],
+        ["Enter text in the phone field", "Invalid phone message", "No validation"],
+        ["Refresh the list after adding a guest", "New guest appears", "Guest not listed"],
+      ],
+      github: "https://github.com/ToobaFayyaz55/SCD-Labs",
+    },
+    {
+      name: "Sarmaya",
+      area: "blockchain",
+      type: "team",
+      about: "A mutual fund management system designed to make investment records tamper-evident. It combines role-based dashboards with on-chain audit verification, so changes to records can be checked.",
+      tech: "The source code is private.",
+    },
+  ],
+
+  // -------------------------------------------------------------- EXPERIENCE
+  experience: [
+    {
+      role: "QA Intern",
+      company: "Matrix Systems",
+      dates: "August to November 2026",
+      tasks: [
+        "Prepared test scenarios and test cases from requirements",
+        "Ran functional tests across application features",
+        "Checked actual behaviour against expected results and requirements",
+        "Identified, documented and reported defects",
+      ],
+    },
+  ],
+
+  // ------------------------------------------------------------------ SKILLS
+  skills: {
+    "Mobile": ["Flutter and Dart", "React Native", "Firebase", "Supabase"],
+    "Web and backend": ["JavaScript and React", "HTML, CSS, Tailwind", "Java and Spring Boot", "Python"],
+    "Data and tools": ["Oracle and MySQL", "SQLite", "Git and GitHub", "GitHub Actions"],
+    "Testing": ["Test case design", "Functional testing", "Requirement validation", "Bug reporting"],
+  },
+
+};

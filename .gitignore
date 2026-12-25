@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated or local files
+node_modules/
+test-results/
+playwright-report/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
