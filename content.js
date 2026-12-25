@@ -52,15 +52,9 @@ const CONTENT = {
       about: "A tailoring marketplace that connects customers, local tailors and delivery riders through three Flutter apps and a React admin panel.",
       myPart: "in the tailor app I built the delivery request and ride status flow, the approval screens for new tailors, password reset, tailor portfolios, and English and Urdu language support.",
       tech: "Flutter, Bloc, Firebase, Supabase, React, Tailwind CSS",
-      image: "stitchanda-mascot.webp",
-      imageText: "StitchAnda mascot sewing a piece of fabric",
+      phones: ["stitchanda-customer.webp", "stitchanda-tailor.webp", "stitchanda-driver.webp"],
       color: "#f5dfc8",
-      parts: [
-        ["Customer app", "Order custom clothing"],
-        ["Tailor app", "Manage orders and profile"],
-        ["Driver app", "Handle deliveries"],
-        ["Admin panel", "Oversee the marketplace"],
-      ],
+      demo: "stitchanda-demo.mp4",
       github: "https://github.com/ToobaFayyaz55/StitchAnda-Digital-Tailoring-Marketplace",
     },
     {
