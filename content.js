@@ -121,7 +121,8 @@ const CONTENT = {
       area: "blockchain",
       type: "team",
       about: "A mutual fund management system designed to make investment records tamper-evident. It combines role-based dashboards with on-chain audit verification, so changes to records can be checked.",
-      tech: "The source code is private.",
+      tech: "Ethereum Sepolia testnet, with simulated payments. The source code is private.",
+      live: "https://sarmaya-web.vercel.app",
     },
   ],
 
