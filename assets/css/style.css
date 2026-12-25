@@ -99,6 +99,7 @@ nav a:hover,nav a[aria-current]{color:var(--marigold)}
 #qa-projects .actions{margin-top:20px}
 #chain-small{margin-top:40px}
 .stack>*+*{margin-top:44px}
+#other-jobs{margin-top:40px;max-width:44rem}
 #qa-projects h3+p{margin-top:12px}
 .job ul{margin-top:18px}
 .job li{padding:11px 0;border-top:1px solid var(--line)}

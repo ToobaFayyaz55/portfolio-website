@@ -32,6 +32,7 @@
     const items = [
       p.demo && el('button', { class: 'btn', type: 'button', 'data-video': `assets/video/${p.demo}`, 'data-title': `${p.name} demo` }, `Watch ${p.name} demo`),
       p.live && el('a', { class: 'btn', href: p.live }, `Open ${p.name}`),
+      ...(p.links ?? []).map(([label, url]) => el('a', { class: 'btn', href: url }, label)),
       p.github && el('a', { class: 'btn', href: p.github }, `${p.name} on GitHub`),
     ].filter(Boolean);
     return items.length > 0 && el('div', { class: 'actions' }, items);
@@ -78,7 +79,8 @@
     const isLarge = (p) => p.featured && visual(p);
     fill('dev-large', dev.filter(isLarge).map(large));
     fill('dev-small', dev.filter((p) => !isLarge(p)).map(small));
-    fill('jobs', experience.map(job));
+    fill('jobs', experience.filter((j) => j.area === 'qa').map(job));
+    fill('other-jobs', experience.filter((j) => j.area !== 'qa').map(job));
     fill('qa-projects', inArea('qa').map(testing));
     fill('chain-large', inArea('blockchain').filter(isLarge).map(large));
     fill('chain-small', inArea('blockchain').filter((p) => !isLarge(p)).map(small));

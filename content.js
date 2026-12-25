@@ -26,13 +26,14 @@
       color: "#d9c9fb",               // background behind the picture
       demo: "my-demo.mp4",
       github: "https://github.com/ToobaFayyaz55/...",
-      live: "https://...",
+      live: "https://...",            // one link, or several: links: [["Customer portal", "https://..."]]
     },
 
   EXPERIENCE TEMPLATE (copy from here)
 
     {
       role: "Job title",
+      area: "qa",                     // qa = QA section, delete the line = About section
       company: "Company",
       dates: "January to March 2027",
       tasks: ["First task", "Second task"],
@@ -95,6 +96,19 @@ const CONTENT = {
       color: "#bfe3dc",
       demo: "medicare-demo.mp4",
       github: "https://github.com/ToobaFayyaz55/MediCare_Diary",
+    },
+    {
+      name: "Ticket Management System",
+      area: "development",
+      type: "solo",
+      label: "Solo internship project",
+      about: "A help desk for network support teams, made as my internship project at SiliconSt. Customers report problems in a web portal, admins assign them to engineers, and engineers update each job from a mobile app. The links open a demo version of the three web portals, starting at the sign-in page.",
+      tech: "React, TypeScript, Flutter, Firebase, Node.js, Express. The source code is private.",
+      links: [
+        ["Customer portal", "https://helpdesksys-88dff.web.app"],
+        ["Admin portal", "https://helpdesksys-88dff-admin.web.app"],
+        ["Super admin portal", "https://helpdesksys-88dff-super.web.app"],
+      ],
     },
     {
       name: "Fashion store deployment",
@@ -165,6 +179,7 @@ const CONTENT = {
   experience: [
     {
       role: "QA Intern",
+      area: "qa",
       company: "Matrix Systems",
       dates: "August to November 2026",
       tasks: [
@@ -172,6 +187,16 @@ const CONTENT = {
         "Ran functional tests across application features",
         "Checked actual behaviour against expected results and requirements",
         "Identified, documented and reported defects",
+      ],
+    },
+    {
+      role: "Network Security Intern",
+      company: "SiliconSt.",
+      dates: "February to May 2026",
+      tasks: [
+        "Built a ticket management system for the company",
+        "Learned to draw network diagrams",
+        "Learned the basics of computer networks",
       ],
     },
   ],
