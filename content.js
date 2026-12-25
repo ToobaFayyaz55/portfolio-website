@@ -101,6 +101,21 @@ const CONTENT = {
       github: "https://github.com/ToobaFayyaz55/E-Commerce-Website",
     },
     {
+      name: "Toolshop manual testing project",
+      area: "qa",
+      type: "solo",
+      about: "A full test cycle for a practice online shop with deliberate defects: test plan, 105 cases, 36 bug reports, API and SQL checks, and a recommendation not to release. All 105 cases were run by script: 58 passed, 46 failed and one was blocked. The documents and the scripted run were prepared with AI assistance.",
+      myPart: "I ran 11 of the cases again by hand on the public copy of the shop. That run also found an error message that the script had missed.",
+      tech: "Excel, Postman, SQL",
+      tableTitle: "Three of the nine cases that failed in my run by hand, 25 December 2026",
+      table: [
+        ["Sort products by price, high to low", "Highest price first", "Lowest price first"],
+        ["Check line totals in the cart", "Correct total for each product", "Every line shows zero"],
+        ["Add a product to the cart", "Message confirms it was added", "Error message appears"],
+      ],
+      github: "https://github.com/ToobaFayyaz55/toolshop-manual-testing",
+    },
+    {
       name: "Hotingo guest management tests",
       area: "qa",
       type: "team",
