@@ -102,8 +102,13 @@ const CONTENT = {
       area: "development",
       type: "solo",
       label: "Solo internship project",
+      featured: true,
       about: "A help desk for network support teams, made as my internship project at SiliconSt. Customers report problems in a web portal, admins assign them to engineers, and engineers update each job from a mobile app. The links open a demo version of the three web portals, starting at the sign-in page.",
       tech: "React, TypeScript, Flutter, Firebase, Node.js, Express. The source code is private.",
+      image: "ticket-system-admin.webp",
+      imageText: "Ticket Management System admin dashboard with sample tickets",
+      color: "#c9dcf2",
+      demo: "ticket-system-demo.mp4",
       links: [
         ["Customer portal", "https://helpdesksys-88dff.web.app"],
         ["Admin portal", "https://helpdesksys-88dff-admin.web.app"],
@@ -175,6 +180,7 @@ const CONTENT = {
       image: "sarmaya-home.webp",
       imageText: "Sarmaya home page with a fund price chart, an on-chain record and an auditor check",
       color: "#f6cdd3",
+      demo: "sarmaya-demo.mp4",
       live: "https://sarmaya-web.vercel.app",
     },
     {
@@ -206,16 +212,6 @@ const CONTENT = {
         "Ran functional tests across application features",
         "Checked actual behaviour against expected results and requirements",
         "Identified, documented and reported defects",
-      ],
-    },
-    {
-      role: "Network Security Intern",
-      company: "SiliconSt.",
-      dates: "February to May 2026",
-      tasks: [
-        "Built a ticket management system for the company",
-        "Learned to draw network diagrams",
-        "Learned the basics of computer networks",
       ],
     },
   ],
