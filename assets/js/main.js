@@ -35,3 +35,6 @@ document.querySelectorAll('[data-video]').forEach((button) => {
 dialog.querySelector('button').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
 dialog.addEventListener('close', () => { video.pause(); video.removeAttribute('src'); video.load(); });
+
+// Footer year
+document.getElementById('year').textContent = new Date().getFullYear();
