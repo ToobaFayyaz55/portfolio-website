@@ -1,8 +1,8 @@
 # Portfolio website
 
-Personal portfolio of Tooba Fayyaz, Software Developer. Live at <https://toobafayyaz55.github.io/portfolio-website/>.
+Personal portfolio of Tooba Fayyaz, Software Engineer. Live at <https://toobafayyaz55.github.io/portfolio-website/>.
 
-It covers software development first, then QA and blockchain. Every project is labelled as solo, team or contribution.
+It covers QA first, then AI, software development and blockchain. Every project is labelled as solo, team or contribution.
 
 ## Add or change content
 

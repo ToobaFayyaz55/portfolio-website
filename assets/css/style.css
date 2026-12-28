@@ -88,6 +88,7 @@ nav a:hover,nav a[aria-current]{color:var(--marigold)}
 .more article{overflow-wrap:break-word}
 .more article:only-child{grid-column:1/-1}
 .more:empty{display:none}
+.alt .more article{background:var(--bg)}
 .more h3{margin-top:12px}
 .more h3+p{margin-top:10px}
 
@@ -97,7 +98,7 @@ nav a:hover,nav a[aria-current]{color:var(--marigold)}
 .problem{margin-top:32px;padding:20px;border:2px solid var(--fail);border-radius:10px;color:var(--fail)}
 #qa-projects .visual{margin-top:18px}
 #qa-projects .actions{margin-top:20px}
-#chain-small{margin-top:40px}
+#ai-small,#chain-small{margin-top:40px}
 .stack>*+*{margin-top:44px}
 #other-jobs{margin-top:40px;max-width:44rem}
 #other-jobs:empty{display:none}

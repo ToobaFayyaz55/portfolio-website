@@ -75,23 +75,22 @@
   try {
     const { projects, experience = [], skills = {} } = CONTENT;
     const inArea = (area) => projects.filter((p) => p.area === area);
-    const dev = inArea('development');
     const isLarge = (p) => p.featured && visual(p);
-    fill('dev-large', dev.filter(isLarge).map(large));
-    fill('dev-small', dev.filter((p) => !isLarge(p)).map(small));
+    for (const [id, area] of [['ai', 'ai'], ['dev', 'development'], ['chain', 'blockchain']]) {
+      fill(`${id}-large`, inArea(area).filter(isLarge).map(large));
+      fill(`${id}-small`, inArea(area).filter((p) => !isLarge(p)).map(small));
+    }
     fill('jobs', experience.filter((j) => j.area === 'qa').map(job));
     fill('other-jobs', experience.filter((j) => j.area !== 'qa').map(job));
     fill('qa-projects', inArea('qa').map(testing));
-    fill('chain-large', inArea('blockchain').filter(isLarge).map(large));
-    fill('chain-small', inArea('blockchain').filter((p) => !isLarge(p)).map(small));
     fill('skills', Object.entries(skills).map(([name, list]) => el('div', {}, el('h3', {}, name), el('ul', {}, list.map((s) => el('li', {}, s))))));
     for (const p of projects) {
-      if (!['development', 'qa', 'blockchain'].includes(p.area)) console.warn(`"${p.name}" is hidden: area must be development, qa or blockchain.`);
+      if (!['qa', 'ai', 'development', 'blockchain'].includes(p.area)) console.warn(`"${p.name}" is hidden: area must be qa, ai, development or blockchain.`);
     }
   } catch (error) {
     console.error('content.js could not be shown:', error);
     const editing = ['', 'localhost', '127.0.0.1'].includes(location.hostname);
-    fill('dev-large', [el('p', { class: 'problem', role: 'alert' }, editing
+    fill('problem', [el('p', { class: 'problem', role: 'alert' }, editing
       ? 'There is a typing mistake in content.js, so the projects cannot be shown. Check the last block you edited for a missing quote or comma. Do not publish yet.'
       : 'The projects could not be loaded. Please see my GitHub profile instead.')]);
   }

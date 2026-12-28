@@ -15,7 +15,7 @@
 
     {
       name: "Project name",
-      area: "development",            // development, qa or blockchain
+      area: "development",            // qa, ai, development or blockchain
       type: "solo",                   // solo, team or contribution
       featured: true,                 // true = large, delete the line = small card
       about: "What it does and who it is for.",
@@ -43,7 +43,7 @@
 const CONTENT = {
 
   // ---------------------------------------------------------------- PROJECTS
-  // The page shows them in this order.
+  // Inside each section, the page shows them in this order.
   projects: [
     {
       name: "StitchAnda",
@@ -117,7 +117,7 @@ const CONTENT = {
     },
     {
       name: "Test failure investigator",
-      area: "development",
+      area: "ai",
       type: "solo",
       label: "Personal project",
       featured: true,
@@ -131,7 +131,7 @@ const CONTENT = {
     },
     {
       name: "Agent safety lab",
-      area: "development",
+      area: "ai",
       type: "solo",
       label: "Personal project",
       featured: true,
@@ -246,10 +246,10 @@ const CONTENT = {
 
   // ------------------------------------------------------------------ SKILLS
   skills: {
+    "Testing": ["Test case design", "Functional testing", "Requirement validation", "Bug reporting"],
     "Mobile": ["Flutter and Dart", "React Native", "Firebase", "Supabase"],
     "Web and backend": ["JavaScript and React", "HTML, CSS, Tailwind", "Java and Spring Boot", "Python"],
     "Data and tools": ["Oracle and MySQL", "SQLite", "Git and GitHub", "GitHub Actions"],
-    "Testing": ["Test case design", "Functional testing", "Requirement validation", "Bug reporting"],
   },
 
 };
