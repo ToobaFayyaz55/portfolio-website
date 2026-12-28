@@ -66,7 +66,7 @@ nav a:hover,nav a[aria-current]{color:var(--marigold)}
 }
 
 .tag{display:inline-block;padding:3px 12px;border-radius:99px;font-size:.88rem;font-weight:650;background:var(--marigold);color:#24101f}
-.tag.solo{background:var(--plum);color:#fff}
+.tag.solo{background:var(--plum);color:#fff;box-shadow:inset 0 0 0 1px light-dark(transparent,#ffffff66)}
 .tag.contrib{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
 .tech{color:var(--muted);font-size:.96rem;margin-top:14px}
 .mine{margin-top:14px}
@@ -88,11 +88,15 @@ nav a:hover,nav a[aria-current]{color:var(--marigold)}
 .more article{overflow-wrap:break-word}
 .more article:only-child{grid-column:1/-1}
 .more:empty{display:none}
-.alt .more article{background:var(--bg)}
 .more h3{margin-top:12px}
 .more h3+p{margin-top:10px}
 
-.alt{background:var(--soft)}
+/* Each section has its own colour. --soft is for boxes inside it. */
+section{background:var(--bg)}
+#qa{--bg:light-dark(#fff3d4,#322509);--soft:light-dark(#fffaf0,#46341a);--line:light-dark(#e3cb8d,#6b5227)}
+#ai{--bg:light-dark(#e6d8f7,#2a1747);--soft:light-dark(#f6f0fd,#3a245c);--line:light-dark(#c7b0e3,#553a7d)}
+#blockchain{--bg:light-dark(#fadde4,#421228);--soft:light-dark(#fff0f4,#591d39);--line:light-dark(#e5a9ba,#7a3352)}
+#about{--bg:light-dark(#f4e9f1,#251224)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(32px,5vw,72px);margin-top:44px}
 .job strong{display:block;font:650 1.35rem Gabarito,sans-serif}
 .problem{margin-top:32px;padding:20px;border:2px solid var(--fail);border-radius:10px;color:var(--fail)}
